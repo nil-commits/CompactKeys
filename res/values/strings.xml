@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CompactKeys</string>
+    <string name="ime_name">CompactKeys</string>
+    <string name="lang_de">Deutsch (QWERTZ)</string>
+    <string name="lang_en_us">English (US)</string>
+    <string name="lang_en_gb">English (UK)</string>
+    <string name="lang_fr">Français (AZERTY)</string>
+    <string name="lang_es">Español (QWERTY)</string>
+    <string name="lang_it">Italiano (QWERTY)</string>
+    <string name="lang_nl">Nederlands (QWERTY)</string>
+    <string name="lang_pt">Português (QWERTY)</string>
+    <string name="lang_pl">Polski (QWERTY)</string>
+    <string name="lang_tr">Türkçe (QWERTY)</string>
+    <string name="lang_sv">Svenska (QWERTY)</string>
+    <string name="lang_ru">Русский (ЙЦУКЕН)</string>
+</resources>

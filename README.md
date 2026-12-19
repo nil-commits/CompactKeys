@@ -4,6 +4,29 @@ A lightweight, offline, zero-permission Android soft keyboard (`com.compactkeys.
 
 CompactKeys is designed for Android users who prefer the compact key proportions, wider horizontal key spacing, and dedicated top-level umlaut/diacritic layout commonly found on Apple's iOS keyboard, implemented from scratch using native Android Canvas rendering.
 
+## Screenshots
+
+| Deutsch (QWERTZ) · Dark Grey | Deutsch (QWERTZ) · Light Grey |
+| :---: | :---: |
+| ![Deutsch Dark Grey](screenshots/keyboard_de_dark.png) | ![Deutsch Light Grey](screenshots/keyboard_de_light.png) |
+
+| English (US) · Dark Grey | Deutsch (QWERTZ) · OLED Black |
+| :---: | :---: |
+| ![English US Dark Grey](screenshots/keyboard_en_dark.png) | ![Deutsch OLED Black](screenshots/keyboard_de_oled.png) |
+
+| `123` Numbers & Symbols | Emoji Panel |
+| :---: | :---: |
+| ![Numbers and Symbols](screenshots/keyboard_symbols_dark.png) | ![Emoji Panel](screenshots/keyboard_emoji_dark.png) |
+
+<details>
+<summary>Full-screen Settings &amp; Multi-Language Picker preview</summary>
+<br>
+<p align="center">
+  <img src="screenshots/de_dark.png" alt="CompactKeys Settings and German QWERTZ" width="320">
+  <img src="screenshots/de_light.png" alt="CompactKeys Settings and Light Grey Theme" width="320">
+</p>
+</details>
+
 ## Features
 
 - **12 Built-In Language Layouts**
